@@ -1,0 +1,6 @@
+{
+  "name": "MKG GROUPS HR ABHIU",
+  "description": "MKG GROUPS HR ABHIU - A high-fidelity HR attendance workbook featuring a 13-sheet dashboard and monthly calendar systems for 2026. Includes interactive calendar entries, daily registers, automated attendance rules, holiday calendars, and dynamic visual analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

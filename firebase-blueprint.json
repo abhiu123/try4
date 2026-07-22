@@ -1,0 +1,38 @@
+{
+  "collections": {
+    "employees": {
+      "fields": {
+        "id": "string",
+        "name": "string",
+        "role": "string",
+        "department": "string",
+        "companyName": "string",
+        "location": "string",
+        "officeStartTime": "string",
+        "officeClosingTime": "string",
+        "joiningDate": "string",
+        "monthlySalary": "number",
+        "casualLeaveQuota": "number",
+        "sickLeaveQuota": "number",
+        "updatedAt": "string"
+      },
+      "indexes": []
+    },
+    "attendance": {
+      "fields": {
+        "employeeId": "string",
+        "monthIndex": "number",
+        "records": "array",
+        "updatedAt": "string"
+      },
+      "indexes": [
+        {
+          "fields": [
+            {"fieldPath": "employeeId", "order": "ASCENDING"},
+            {"fieldPath": "monthIndex", "order": "ASCENDING"}
+          ]
+        }
+      ]
+    }
+  }
+}
